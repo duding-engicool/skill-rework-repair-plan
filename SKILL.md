@@ -1,5 +1,7 @@
 ---
 name: rework-repair-plan
+slug: rework-repair-plan
+displayName: 返工/返修处置方案
 version: 1.0.0
 description: 面向质量/工艺/客户质量工程师的返工返修处置方案生成技能，依据具体不符合品的客观信息与客户要求，制定针对性的返工或返修处置方案（非通用 SOP）。
 ---
